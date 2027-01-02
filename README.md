@@ -13,4 +13,4 @@ Excel, Power BI and Python (Pandas, Matplotlib).
 - Channel performance shows where revenue is concentrated.
 
 ## Portfolio
-https://creative-sleep-0ac.notion.site/Sansa-Abdullah-Data-Analyst-Portfolio-3a9a92930d8d8054b9a8c42a9f676334
+https://sasansa.notion.site/Sansa-Abdullah-Data-Analyst-Portfolio-3a9a92930d8d8054b9a8c42a9f676334
